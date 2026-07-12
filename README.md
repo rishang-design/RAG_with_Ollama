@@ -12,13 +12,10 @@
 
   <br />
 
-
-  <img src="https://via.placeholder.com/800x400.png?text=Add+Project+Screenshot+Here" alt="Project Screenshot" width="800" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" />
-
   <br /><br />
 
 <div align="center">
-  <video src="" width="1000" controls muted poster="https://via.placeholder.com/1000x500.png?text=Add+Demo+Video+Here">
+  <video src="https://github.com/user-attachments/assets/6572c647-51b9-4ef5-bd7a-11fdcdfa50b4" width="1000" controls muted poster="https://via.placeholder.com/1000x500.png?text=Add+Demo+Video+Here">
     Your browser does not support the video tag.
   </video>
 </div>
